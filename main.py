@@ -7,8 +7,8 @@ Writes a single sentence of advice for someone starting over to
 import os
 
 ENTRY = (
-    "Call the person who still believes in you before sunset, "
-    "and ask them to check your first step tomorrow morning."
+    "Call the person who still believes in you before sundown, "
+    "and ask them to hold you to your first step tomorrow at dawn."
 )
 
 
